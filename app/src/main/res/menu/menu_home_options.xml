@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_home_options"
+        android:title="@string/options_btn"
+        app:actionLayout="@layout/view_toolbar_options_button"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/header_sort"
+        android:title="@string/sort_options_title"
+        android:enabled="false"
+        android:visible="false"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_home_sort_desc"
+        android:title="@string/date_desc"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_home_sort_asc"
+        android:title="@string/date_asc"
+        android:visible="false"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/header_other"
+        android:title="@string/other_options_title"
+        android:enabled="false"
+        android:visible="false"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_home_show_resolved"
+        android:title="@string/show_resolved_posts"
+        android:visible="false"
+        app:showAsAction="never" />
+
+</menu>

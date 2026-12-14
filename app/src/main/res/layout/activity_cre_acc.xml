@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_grey">
+
+    <TextView
+        android:id="@+id/AppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="110dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/app_title"
+        android:textColor="@color/dark_grey"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/CreAccSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/creacc_text"
+        android:textColor="@color/mid_grey"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/AppTitle" />
+
+    <EditText
+        android:id="@+id/fname_text"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:autofillHints=""
+        android:fontFamily="sans-serif-medium"
+        android:hint="@string/fname_text"
+        android:inputType="textPersonName"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/CreAccSubtitle" />
+
+    <EditText
+        android:id="@+id/lname_text"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:autofillHints=""
+        android:fontFamily="sans-serif-medium"
+        android:hint="@string/lname_text"
+        android:inputType="textPersonName"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="@+id/fname_text"
+        app:layout_constraintStart_toStartOf="@+id/fname_text"
+        app:layout_constraintTop_toBottomOf="@id/fname_text" />
+
+    <EditText
+        android:id="@+id/email_text"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:autofillHints=""
+        android:fontFamily="sans-serif-medium"
+        android:hint="@string/hint_email"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="@+id/lname_text"
+        app:layout_constraintStart_toStartOf="@+id/lname_text"
+        app:layout_constraintTop_toBottomOf="@+id/lname_text" />
+
+    <EditText
+        android:id="@+id/pass_text"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:autofillHints=""
+        android:fontFamily="sans-serif-medium"
+        android:hint="@string/hint_password"
+        android:inputType="textPassword"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="@+id/email_text"
+        app:layout_constraintStart_toStartOf="@+id/email_text"
+        app:layout_constraintTop_toBottomOf="@id/email_text" />
+
+    <EditText
+        android:id="@+id/pass_text2"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:autofillHints=""
+        android:fontFamily="sans-serif-medium"
+        android:hint="@string/hint_password2"
+        android:inputType="textPassword"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="@+id/pass_text"
+        app:layout_constraintStart_toStartOf="@+id/pass_text"
+        app:layout_constraintTop_toBottomOf="@id/pass_text" />
+
+    <Button
+        android:id="@+id/btnCrAcc2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="@color/dark_grey"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/btn_cracc"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/pass_text2"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="@+id/pass_text2"
+        app:layout_constraintTop_toBottomOf="@+id/pass_text2"
+        app:layout_constraintWidth_max="320dp" />
+    <TextView
+        android:id="@+id/login_heading_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/have_account"
+        android:textColor="@color/dark_grey"
+        android:textColorHint="@color/mid_grey"
+        app:layout_constraintEnd_toEndOf="@+id/btnCrAcc2"
+        app:layout_constraintStart_toStartOf="@+id/btnCrAcc2"
+        app:layout_constraintTop_toBottomOf="@+id/btnCrAcc2" />
+
+
+    <Button
+        android:id="@+id/btnGoLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="@color/mid_grey"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/sign_in"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="@+id/login_heading_text"
+        app:layout_constraintStart_toStartOf="@+id/login_heading_text"
+        app:layout_constraintTop_toBottomOf="@+id/login_heading_text" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

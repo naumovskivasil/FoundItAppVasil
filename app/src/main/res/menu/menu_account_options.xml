@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_account_options"
+        android:title="@string/options_btn"
+        app:actionLayout="@layout/view_toolbar_options_button"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/header_sort"
+        android:title="@string/sort_options_title"
+        android:enabled="false"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_sort_desc"
+        android:title="@string/date_desc"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_sort_asc"
+        android:title="@string/date_asc"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/header_filter"
+        android:title="@string/filter_options_title"
+        android:enabled="false"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_only_resolved"
+        android:title="@string/resolved_only"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/header_account"
+        android:title="@string/acc_upper"
+        android:enabled="false"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_edit_name"
+        android:title="@string/change_fname_lname"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_logout"
+        android:title="@string/btn_logout"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account_delete"
+        android:title="@string/delete_acc_text"
+        android:visible="false"
+        app:showAsAction="never" />
+
+</menu>

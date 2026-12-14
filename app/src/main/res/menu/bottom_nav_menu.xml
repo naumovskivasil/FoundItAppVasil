@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/cream">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/round_home_24"
+        android:title="@string/home"/>
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/round_pin_drop_24"
+        android:title="@string/map"/>
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/round_person_24"
+        android:title="@string/account"/>
+</menu>

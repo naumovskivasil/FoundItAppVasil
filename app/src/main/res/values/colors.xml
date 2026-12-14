@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="deep_brown">#3F251B</color>
+    <color name="coffee">#6F4E37</color>
+    <color name="cream">#FFEEDB</color>
+    <color name="creamier">#edc9a1</color>
+    <color name="pale_brown">#7a6854</color>
+
+    <color name="dark_grey">#37474F</color>
+    <color name="mid_grey">#546E7A</color>
+    <color name="light_grey">#ECEFF1</color>
+
+
+</resources>

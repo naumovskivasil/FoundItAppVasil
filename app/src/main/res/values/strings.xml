@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">FoundIt App Vasil</string>
+    <string name="app_title">FoundIt</string>
+    <string name="login_text">најава</string>
+    <string name="hint_email">е-адреса</string>
+    <string name="hint_password">лозинка</string>
+    <string name="btn_login">најави се</string>
+    <string name="btn_cracc">креирај сметка</string>
+    <string name="noacc_text">Немате сметка?</string>
+
+    <string name="creacc_text">нова сметка</string>
+    <string name="fname_text">име</string>
+    <string name="lname_text">презиме</string>
+    <string name="hint_password2">повтори лозинка</string>
+
+    <string name="home">дома</string>
+    <string name="map">мапа</string>
+    <string name="account">сметка</string>
+
+    <string name="search">пребарај</string>
+    <string name="lost">изгубено</string>
+    <string name="found">најдено</string>
+
+    <string name="category">Категорија:</string>
+    <string name="obj_title">Наслов на предмет</string>
+    <string name="location">Локација:</string>
+    <string name="date">Датум:</string>
+    <string name="description">Опис:</string>
+    <string name="contact">Контакт:</string>
+    <string name="btn_back">назад</string>
+
+    <string name="default_name">Корисник</string>
+    <string name="default_email">korisnik@example.com</string>
+    <string name="btn_myposts">мои објави</string>
+    <string name="btn_saved">зачувани објави</string>
+    <string name="btn_logout">одјави се</string>
+
+    <string name="new_item">нова објава</string>
+    <string name="choose_type">тип на објава:</string>
+    <string name="hint_title">назив на предмет</string>
+    <string name="hint_description">опис на предметот</string>
+    <string name="post_item">објави</string>
+    <string name="cancel">откажи</string>
+    <string name="edit">уреди</string>
+    <string name="delete">избриши</string>
+    <string name="add_photo">додај слика</string>
+
+    <string name="mark_as_resolved">означи како разрешено</string>
+    <string name="have_account">Веќе имате сметка?</string>
+    <string name="sign_in">најави се</string>
+    <string name="object_image">Фотографија на предметот</string>
+    <string name="save_post">зачувај објава</string>
+    <string name="choose_location">Избери локација:</string>
+    <string name="chosen_location">Избрана локација: не е избрана</string>
+    <string name="confirm_location">потврди локација</string>
+    <string name="date_text">Датум:</string>
+    <string name="choose_date_dd_mm_yyyy">Избери датум (dd.MM.yyyy)</string>
+    <string name="contact_text_hint">Контакт (е-адреса или телефон):</string>
+    <string name="email_address">Е-адреса</string>
+    <string name="telephone">Телефон</string>
+    <string name="rotate">ротирај</string>
+    <string name="flip">преврти</string>
+    <string name="resolved_posts">Разрешени објави</string>
+    <string name="no_resolved_posts">Нема разрешени објави.</string>
+    <string name="my_location">моја локација</string>
+    <string name="resolved">разрешено</string>
+    <string name="options_btn">опции ▾</string>
+    <string name="sort_options_title">Сортирај</string>
+    <string name="date_desc">датум: опаѓачки</string>
+    <string name="date_asc">датум: растечки</string>
+    <string name="filter_options_title">Филтрирај</string>
+    <string name="resolved_only">само разрешени</string>
+    <string name="acc_upper">Сметка</string>
+    <string name="change_fname_lname">промени име и презиме</string>
+    <string name="delete_acc_text">избриши сметка</string>
+    <string name="other_options_title">Друго</string>
+    <string name="show_resolved_posts">прикажи разрешени објави</string>
+    <string name="last_30_days">само во последните 30 дена</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
